@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="sv">
+
+<!-- all osynlig info om sidan -->
+<head>
+<!-- teckenkodningen -->
+  <meta charset="utf-8">
+
+  <!-- anpassar layouten till olika skärmar -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Labb 2 - Grupp 77</title>
+  <!-- länk till css fil -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- allt innehåll ligger här och container används för styling i css -->
+  <main class="container">
+    <h1>Labb 2 - Grupp 77</h1>
+
+<!-- justerar inputs färg -->
+    <div class="field">
+      <label for="color">Färg</label>
+      <input type="text" name="color" id="color" class="textfield" placeholder="">
+    </div>
+
+<!-- självaste inputen/innehållet -->
+    <div class="field">
+      <label for="content">Innehåll</label>
+      <input type="text" name="content" id="content" class="textfield" placeholder="">
+    </div>
+
+<!-- kryssruta för att kunna välja om man vill ha styling på sin input -->
+    <div class="checkbox-field">
+      <input type="checkbox" name="divStyle" id="divStyle" class="checkbox">
+      <label for="divStyle">Stil på box</label>
+    </div>
+
+<!-- knapp som raderar/tömmer innehållet -->
+    <button id="applyBtn" class="btn" type="button">Ta bort</button>
+
+<!-- här är den tomma rutan som ska förändras, här visas resultatet -->
+    <div id="targetDiv"></div>
+  </main>
+<!-- länk till script.js med defer så att javascript körs först när sidan är laddad -->
+  <script src="script.js" defer></script>
+</body>
+</html>
